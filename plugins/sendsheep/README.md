@@ -13,7 +13,7 @@ Sending pauses at the cap, so there is no overage bill.
 
 ## Connect
 
-Install SendSheep (formerly ManyInbox) from the Claude directory,
+Add SendSheep (formerly ManyInbox) from the Claude directory,
 then connect your SendSheep workspace when Claude asks you to sign
 in and approve access. Access uses OAuth: no key to copy or paste,
 and you can revoke it from your SendSheep account at any time.
@@ -52,9 +52,8 @@ app".
 - Password-reset, magic-link and two-factor mail is never acted on.
 - The plugin talks only to your own SendSheep workspace, using the
   access you approve when you connect.
-- Data: the plugin sends your approved tool calls to
-  https://app.sendsheep.net/api/mcp (SendSheep's own service) and
-  nowhere else. No third parties receive your data from the plugin.
+- Data: the plugin sends your approved tool calls to SendSheep's own
+  service, at the address in its connector settings, and nowhere else. No third parties receive your data from the plugin.
 - Mail is stored in the EU, never sold, and never used as training
   data. You can export everything and delete your account on request.
 

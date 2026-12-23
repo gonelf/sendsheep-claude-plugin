@@ -23,8 +23,8 @@ before 23 December 2026 keep unlimited domains on Free.
 3. **Forward mail in** — point each address (hello@, support@,
    sales@, …) at the forwarding target the app shows for that domain,
    using the user's existing mail setup. Nothing to migrate; existing
-   mail keeps working. The app has per-provider guides. The target ends
-   in getmanyinbox.com, SendSheep's old name; that is expected.
+   mail keeps working. The app has per-provider guides. The target
+   still uses SendSheep's old name, ManyInbox; that is expected.
 4. **Verify sending** — add the DKIM records the app shows, then use
    Domains → Setup → Re-check. Replies queue until sending is
    verified rather than sending with a broken identity.
