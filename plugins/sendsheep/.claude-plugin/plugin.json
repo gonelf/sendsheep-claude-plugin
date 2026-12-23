@@ -9,5 +9,19 @@
   "name": "sendsheep",
   "privacyPolicyUrl": "https://sendsheep.net/privacy/",
   "supportUrl": "https://sendsheep.net",
-  "version": "1.1.1"
+  "termsOfServiceUrl": "https://sendsheep.net/terms/",
+  "version": "1.1.2",
+  "keywords": [
+    "email",
+    "inbox",
+    "shared inbox",
+    "support inbox",
+    "customer support",
+    "help desk",
+    "transactional email",
+    "email api",
+    "multiple domains",
+    "indie hackers",
+    "saas"
+  ]
 }
