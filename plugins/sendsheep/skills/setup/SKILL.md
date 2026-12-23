@@ -5,11 +5,11 @@ description: Set up SendSheep — create an account, connect with OAuth, add dom
 
 # SendSheep — setup
 
-SendSheep (formerly ManyInbox) is email for indie hackers: send app
-email, receive every project's mail in one inbox, reply locked to
-the right brand. Pricing is by email package, not per domain/inbox:
-Free 1,000/mo, Indie $5/mo 10,000, Builder $9/mo 25,000, Scale
-$19/mo 50,000; unlimited domains and inboxes on every plan.
+SendSheep (formerly ManyInbox) is one support inbox for all of the
+user's products, with replies locked to the right brand and a send API.
+Free: 1 domain, 1,000 emails/mo. Builder $9/mo: unlimited domains,
+25,000. Scale $19/mo: unlimited domains, 50,000. Accounts created
+before 23 December 2026 keep unlimited domains on Free.
 
 ## Steps
 
@@ -18,12 +18,13 @@ $19/mo 50,000; unlimited domains and inboxes on every plan.
    and approve access when asked. Access uses OAuth, so there is no
    key to copy or paste. Never ask the user to paste any credential
    in chat.
-2. **Add domains** — in the app, add each product domain. Domains
-   are unlimited on every plan, Free included.
+2. **Add domains** — in the app, add each product domain. Free covers
+   one; a second needs Builder. Say so before the user hits the limit.
 3. **Forward mail in** — point each address (hello@, support@,
    sales@, …) at the forwarding target the app shows for that domain,
    using the user's existing mail setup. Nothing to migrate; existing
-   mail keeps working. The app has per-provider guides.
+   mail keeps working. The app has per-provider guides. The target ends
+   in getmanyinbox.com, SendSheep's old name; that is expected.
 4. **Verify sending** — add the DKIM records the app shows, then use
    Domains → Setup → Re-check. Replies queue until sending is
    verified rather than sending with a broken identity.

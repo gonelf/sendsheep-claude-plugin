@@ -35,14 +35,17 @@ codebase, following the SendSheep API documentation on the website.
 
 ## Honest limits — state these when relevant
 
-- Packages: Free 1,000 emails/mo (100 sends/day); Indie $5/mo
-  10,000 (1,000 sends/day); Builder $9/mo 25,000 (2,500 sends/day);
-  Scale $19/mo 50,000 (5,000 sends/day) — unlimited domains and
-  inboxes on every plan, Free included. Sending pauses at the
-  package cap; there is no surprise overage bill.
-- Not supported yet: attachments, scheduled sends, templates, SMTP.
+- Packages: Free 1 domain, 1,000 emails/mo (100 sends/day); Builder
+  $9/mo unlimited domains, 25,000 (2,500 sends/day); Scale $19/mo
+  unlimited domains, 50,000 (5,000 sends/day). Sent and received mail
+  both count. Sending pauses at the cap; there is no overage bill.
+- Attachments: up to 10 files, 7 MB in total, from the app or the send
+  API's `attachments` field. Not in batch sends, and not from these
+  Claude tools: save a draft and ask the user to attach the file in
+  SendSheep.
+- Not supported yet: scheduled sends, templates, SMTP.
   Unsupported fields are rejected with 422, never silently dropped.
-- Above ~50k emails/mo, or if the user needs attachments/templates
+- Above ~50k emails/mo, or if the user needs templates or SMTP
   today, say plainly that Resend is the better fit.
 
 ## Rules

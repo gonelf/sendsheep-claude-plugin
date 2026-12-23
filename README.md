@@ -1,15 +1,15 @@
 # SendSheep for Claude
 
-Email for indie hackers, inside Claude. Send app email, receive every
-project's mail in one inbox, and reply locked to the right brand.
+One support inbox for all your products, inside Claude. Every domain's
+mail arrives in one place, replies are locked to the right brand, and
+your apps can send through the same account.
 Claude can read, search, triage and draft; sending always needs your
 approval of the exact text.
 
-Unlimited domains and emails for free, pay to scale not to start.
-Every plan — Free included — has unlimited domains and inboxes; you
-only pay for email volume: Free 1,000 emails a month (100
-sends/day), Indie $5 a month for 10,000, Builder $9 for 25,000,
-Scale $19 for 50,000. Sending pauses at the cap — no overage bill.
+Free covers one domain and 1,000 emails a month (100 sends/day), no
+card needed. Builder is $9 a month for unlimited domains and 25,000
+emails; Scale is $19 for 50,000. Sent and received mail both count.
+Sending pauses at the cap, so there is no overage bill.
 
 ## Connect
 
