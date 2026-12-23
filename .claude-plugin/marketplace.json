@@ -1,1 +1,22 @@
-{"description":"SendSheep plugins: email for indie hackers — send, receive, one inbox for all your projects.","name":"sendsheep","owner":{"name":"Gonçalo Henriques"},"plugins":[{"category":"productivity","description":"Email for indie hackers: send + receive + one inbox for all your projects, replies locked to the right brand.","name":"sendsheep","source":"./plugins/sendsheep","tags":["email","inbox","transactional-email","support"],"version":"1.0.0"}]}
+{
+  "description": "SendSheep plugins: one support inbox for all your products.",
+  "name": "sendsheep",
+  "owner": {
+    "name": "Gonçalo Henriques"
+  },
+  "plugins": [
+    {
+      "category": "productivity",
+      "description": "One support inbox for all your products, replies locked to the right brand, plus a send API.",
+      "name": "sendsheep",
+      "source": "./plugins/sendsheep",
+      "tags": [
+        "email",
+        "inbox",
+        "transactional-email",
+        "support"
+      ],
+      "version": "1.1.0"
+    }
+  ]
+}

@@ -1,1 +1,13 @@
-{"author":{"name":"Gonçalo Henriques"},"description":"Email for indie hackers: send app email, receive every project's mail in one inbox, reply locked to the right brand. Unlimited domains and emails for free, pay to scale not to start. Free plans add a short 'Sent via' line to outgoing mail; paid plans can remove it.","displayName":"SendSheep","documentationUrl":"https://sendsheep.net/docs/","homepage":"https://sendsheep.net","name":"sendsheep","privacyPolicyUrl":"https://sendsheep.net/privacy/","supportUrl":"https://sendsheep.net","version":"1.0.0"}
+{
+  "author": {
+    "name": "Gonçalo Henriques"
+  },
+  "description": "One support inbox for all your products: every domain's mail in one place, replies locked to the right brand, plus a send API for your apps. Free for one domain and 1,000 emails a month; $9 a month for unlimited domains. Free plans add a short 'Sent via' line to outgoing mail; paid plans can remove it.",
+  "displayName": "SendSheep",
+  "documentationUrl": "https://sendsheep.net/docs/",
+  "homepage": "https://sendsheep.net",
+  "name": "sendsheep",
+  "privacyPolicyUrl": "https://sendsheep.net/privacy/",
+  "supportUrl": "https://sendsheep.net",
+  "version": "1.1.0"
+}
